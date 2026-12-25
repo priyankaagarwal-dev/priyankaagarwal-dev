@@ -1,5 +1,8 @@
-## Hi there 👋
+Hi there 👋
 
+Java, Spring Boot, SQL, and React developer exploring DSA and AI/ML.
+
+- Featured project: [CivicConnect](https://github.com/priyankaagarwal-dev/CivicConnect) — full-stack civic complaint portal with MySQL 8, Flyway, and Leaflet.
 <!--
 **priyankaagarwal-dev/priyankaagarwal-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
